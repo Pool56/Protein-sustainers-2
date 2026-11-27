@@ -1,0 +1,1040 @@
+Below is the GitHub repository in copy-and-paste format. You can create a new repository on GitHub, add the folders and files shown below, and paste each file's contents directly. No download is required.
+The repository is titled AI-Powered Lentil and Microalgae Alternative Protein Platform. It covers the food-science process, AI formulation analysis, Arduino sensor data, AWS integration, testing and validation.
+1. Repository structure
+Create a GitHub repository named:
+ai-lentil-algae-alternative-protein
+Create the following folder and file structure:
+ai-lentil-algae-alternative-protein/
+│
+├── README.md
+├── requirements.txt
+├── .gitignore
+│
+├── data/
+│   ├── example_sensor_readings.csv
+│   └── example_sensory_feedback.csv
+│
+├── src/
+│   ├── __init__.py
+│   ├── formulation.py
+│   ├── sensor_ingest.py
+│   ├── features.py
+│   ├── taste_model.py
+│   └── aws_design.py
+│
+├── tests/
+│   └── test_formulation.py
+│
+└── docs/
+    ├── architecture.md
+    └── validation_plan.md
+2. Main repository files
+File 1: README.md
+This is the main document visitors will see when they open your GitHub repository.
+
+# AI-Powered Lentil and Microalgae Alternative Protein Platform
+
+## Project Overview
+
+This project explores the development of an affordable, nutritious and sustainable alternative-protein product using locally sourced lentils and microalgae, supported by Artificial Intelligence (AI), Internet of Things (IoT), Python and Amazon Web Services (AWS).
+
+The platform aims to help farmers, food scientists and researchers transform agricultural resources into higher-value alternative-protein ingredients.
+
+The proposed formulation uses:
+
+- Lentils as the primary plant-based protein source.
+- Spirulina (Arthrospira) or Chlorella as complementary microalgae protein sources.
+- Berries as potential natural flavour ingredients.
+- Honey as an ingredient under investigation for formulation and taste.
+
+The intended product format is a dry protein powder.
+
+## Problem Statement
+
+Conventional protein supply chains face challenges relating to production costs, environmental pressures, resource consumption and food security.
+
+At the same time, agricultural communities in Kenya have opportunities to create additional value from locally available crops.
+
+However, developing alternative-protein products requires scientific experimentation, nutritional testing, ingredient optimisation, processing control and consumer acceptance.
+
+This project uses AI and digital technologies to support the development and optimisation of alternative-protein formulations.
+
+## Project Objectives
+
+1. Investigate protein recovery from locally sourced lentils.
+2. Explore microalgae as a complementary protein ingredient.
+3. Develop alternative-protein formulations.
+4. Use AI to analyse nutritional, processing and sensory data.
+5. Integrate Arduino sensors to monitor selected processing conditions.
+6. Use AWS cloud services to support data storage and AI analysis.
+7. Investigate renewable-energy-powered processing.
+8. Explore opportunities for farmers to participate in alternative-protein value chains.
+
+## Scientific Approach
+
+### Lentil Protein Processing
+
+The proposed experimental process includes:
+
+1. Cleaning and sorting lentils.
+2. Milling lentils into flour.
+3. Mixing the flour with water.
+4. Investigating alkaline protein solubilisation.
+5. Separating insoluble material through centrifugation or an equivalent method.
+6. Investigating isoelectric precipitation, with approximately pH 4.5 as an initial experimental reference.
+7. Recovering and appropriately processing the protein fraction.
+8. Drying and testing the resulting ingredient.
+
+The actual processing conditions must be optimised through controlled experiments.
+
+Protein extraction concentrates and recovers existing protein; it does not create protein.
+
+### Microalgae Processing
+
+The project investigates Spirulina (Arthrospira) and Chlorella as complementary protein ingredients.
+
+Microalgae will be evaluated separately based on species, supplier specifications, nutritional composition, processing requirements and food-grade status.
+
+Species-dependent cell disruption may be investigated where appropriate.
+
+### Product Formulation
+
+Different proportions of lentil protein and microalgae will be evaluated.
+
+Berries will be investigated as potential flavour ingredients, while honey will be assessed as an optional formulation ingredient.
+
+The final product will undergo nutritional, sensory, microbiological and storage-stability assessment.
+
+Honey will not be assumed to preserve the product.
+
+## AI and Machine Learning
+
+AI is intended to support five areas:
+
+1. Ingredient formulation analysis.
+2. Nutritional data analysis.
+3. Consumer taste and preference prediction.
+4. Processing data analysis.
+5. Research assistance and experimental optimisation.
+
+### Proposed AWS Architecture
+
+- Amazon S3: Experimental data storage.
+- AWS IoT Core: Sensor connectivity.
+- AWS Lambda: Data processing.
+- Amazon Bedrock: AI-assisted research interaction.
+- Amazon SageMaker: Machine learning model development.
+- Amazon CloudWatch: Monitoring.
+- AWS IAM: Access management.
+
+The proposed architecture is subject to implementation and testing.
+
+## IoT Sensor Integration
+
+The project investigates the use of:
+
+- Arduino microcontrollers.
+- pH sensors.
+- Electrical conductivity sensors.
+- Resistors and breadboards.
+- Python for data collection and analysis.
+
+These sensors monitor selected processing conditions.
+
+pH and electrical conductivity are not direct measurements of protein concentration or food safety.
+
+## Project Structure
+
+```text
+data/       Example experimental datasets
+src/        Python source code
+tests/      Automated tests
+docs/       Architecture and validation documentation
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/ai-lentil-algae-alternative-protein.git
+cd ai-lentil-algae-alternative-protein
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run the Project
+
+Calculate protein mass balance:
+
+```bash
+python -m src.formulation
+```
+
+Analyse sensor readings:
+
+```bash
+python -m src.sensor_ingest
+```
+
+Generate formulation features:
+
+```bash
+python -m src.features
+```
+
+Train the example sensory model:
+
+```bash
+python -m src.taste_model
+```
+
+Run tests:
+
+```bash
+pytest
+```
+
+## Intended Beneficiaries
+
+### Farmers
+
+The project aims to create value-addition opportunities for lentil farmers and other agricultural producers.
+
+### Researchers
+
+The platform aims to support food scientists, agricultural researchers and universities conducting alternative-protein experiments.
+
+### Food Businesses
+
+Food manufacturers may benefit from alternative-protein ingredients and AI-assisted formulation services.
+
+## Sustainability
+
+The project investigates:
+
+- Alternative protein sources.
+- Agricultural value addition.
+- Efficient processing.
+- Renewable-energy-powered equipment.
+- Potential diversification of protein supply.
+
+Environmental benefits will require comparative assessment rather than assumption.
+
+## Research and Validation
+
+The project will evaluate:
+
+- Protein concentration using validated laboratory methods such as Kjeldahl or Dumas.
+- Protein recovery and mass balance.
+- Moisture content and water activity.
+- Microbiological quality.
+- Sensory acceptance.
+- Ingredient costs.
+- Processing energy requirements.
+- Product storage stability.
+
+## Important Scientific and Safety Considerations
+
+This repository is a research and development prototype, not a certified food-production system.
+
+- Use food-grade ingredients and reagents.
+- Conduct food processing under qualified supervision.
+- Do not use AI to autonomously dose chemicals.
+- Validate protein content through laboratory analysis.
+- Validate food safety and shelf life independently.
+- Confirm applicable Kenya Bureau of Standards (KEBS) requirements before commercialisation.
+
+## Hackathon Relevance
+
+The project addresses alternative proteins and sustainable food systems through:
+
+1. Scientific and technical innovation.
+2. Appropriate application of AI.
+3. Economic opportunities for farmers.
+4. Environmental and social impact.
+5. Practical implementation and scalability.
+
+## Future Development
+
+Future work includes:
+
+- Larger experimental datasets.
+- Improved machine learning models.
+- AWS cloud deployment.
+- Additional IoT sensors.
+- Food-safety validation.
+- Pilot production.
+- Farmer and researcher partnerships.
+
+## Licence
+
+This project is intended for research, educational and innovation purposes. A suitable open-source licence can be selected before public distribution.
+File 2: requirements.txt
+This file lists the Python packages needed to run the project.
+
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+matplotlib>=3.9
+pyserial>=3.5
+pytest>=8.0
+boto3>=1.35
+File 3: .gitignore
+This prevents unnecessary files and sensitive credentials from being uploaded.
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+*.log
+.DS_Store
+.idea/
+.vscode/
+.aws/
+3. Python source code
+File 4: src/__init__.py
+
+"""
+AI-powered lentil and microalgae alternative protein platform.
+"""
+File 5: src/formulation.py
+This module estimates the protein contribution of ingredients and calculates the total protein content of a formulation.
+
+"""
+Protein formulation and mass-balance calculations.
+
+Note:
+These calculations are estimates based on supplied ingredient data.
+They are not substitutes for laboratory protein analysis.
+"""
+
+from dataclasses import dataclass
+from typing import List
+
+
+@dataclass
+class Ingredient:
+    name: str
+    mass_g: float
+    protein_fraction: float
+
+
+def calculate_protein(ingredient: Ingredient) -> float:
+    """Calculate estimated protein mass in grams."""
+
+    if ingredient.mass_g < 0:
+        raise ValueError("Ingredient mass cannot be negative.")
+
+    if not 0 <= ingredient.protein_fraction <= 1:
+        raise ValueError("Protein fraction must be between 0 and 1.")
+
+    return ingredient.mass_g * ingredient.protein_fraction
+
+
+def analyse_formulation(
+    ingredients: List[Ingredient]
+) -> dict:
+    """Calculate total mass and estimated protein composition."""
+
+    total_mass = sum(i.mass_g for i in ingredients)
+
+    total_protein = sum(
+        calculate_protein(i) for i in ingredients
+    )
+
+    protein_percentage = (
+        total_protein / total_mass * 100
+        if total_mass > 0 else 0
+    )
+
+    return {
+        "total_mass_g": round(total_mass, 2),
+        "estimated_protein_g": round(total_protein, 2),
+        "estimated_protein_percentage": round(
+            protein_percentage, 2
+        )
+    }
+
+
+def example_formulation():
+    """Demonstrate an illustrative formulation."""
+
+    ingredients = [
+        Ingredient("Lentil protein ingredient", 60, 0.50),
+        Ingredient("Microalgae ingredient", 20, 0.55),
+        Ingredient("Berry ingredient", 15, 0.05),
+        Ingredient("Honey", 5, 0.01)
+    ]
+
+    result = analyse_formulation(ingredients)
+
+    print("Alternative Protein Formulation")
+    print("--------------------------------")
+
+    for key, value in result.items():
+        print(f"{key}: {value}")
+
+
+if __name__ == "__main__":
+    example_formulation()
+The ingredient protein fractions above are illustrative inputs only. Replace them with measured values from the actual ingredients and laboratory analysis.
+File 6: src/sensor_ingest.py
+This module reads Arduino sensor data from a CSV file and can also receive serial data from an Arduino.
+
+"""
+Arduino sensor data ingestion.
+
+Expected sensor measurements:
+- pH
+- Electrical conductivity
+
+These are process-monitoring measurements, not direct
+protein concentration measurements.
+"""
+
+import pandas as pd
+
+
+def load_sensor_data(file_path: str) -> pd.DataFrame:
+    """Load sensor readings from CSV."""
+
+    data = pd.read_csv(file_path)
+
+    required_columns = [
+        "timestamp",
+        "ph",
+        "electrical_conductivity"
+    ]
+
+    for column in required_columns:
+        if column not in data.columns:
+            raise ValueError(
+                f"Missing required column: {column}"
+            )
+
+    return data
+
+
+def summarise_sensor_data(data: pd.DataFrame) -> dict:
+    """Generate basic sensor statistics."""
+
+    return {
+        "average_ph": round(data["ph"].mean(), 3),
+        "minimum_ph": round(data["ph"].min(), 3),
+        "maximum_ph": round(data["ph"].max(), 3),
+        "average_conductivity": round(
+            data["electrical_conductivity"].mean(), 3
+        )
+    }
+
+
+def read_arduino_serial(port: str, baud_rate: int = 9600):
+    """
+    Read comma-separated Arduino measurements.
+
+    Example Arduino output:
+    6.8,1200
+    """
+
+    import serial
+
+    connection = serial.Serial(port, baud_rate, timeout=2)
+
+    try:
+        while True:
+            line = connection.readline().decode(
+                "utf-8"
+            ).strip()
+
+            if line:
+                print("Arduino reading:", line)
+
+    except KeyboardInterrupt:
+        print("Sensor monitoring stopped.")
+
+    finally:
+        connection.close()
+
+
+if __name__ == "__main__":
+
+    file_path = "data/example_sensor_readings.csv"
+
+    try:
+        readings = load_sensor_data(file_path)
+
+        print("Sensor Summary")
+        print(summarise_sensor_data(readings))
+
+    except FileNotFoundError:
+        print("Sensor dataset not found.")
+File 7: src/features.py
+This module prepares experimental data for machine learning.
+
+"""
+Experimental feature engineering.
+
+Combines formulation information and process measurements
+to create features for future machine learning models.
+"""
+
+import pandas as pd
+
+
+def create_features(data: pd.DataFrame) -> pd.DataFrame:
+
+    required = [
+        "lentil_percentage",
+        "algae_percentage",
+        "berry_percentage",
+        "honey_percentage",
+        "ph",
+        "electrical_conductivity"
+    ]
+
+    missing = [
+        column for column in required
+        if column not in data.columns
+    ]
+
+    if missing:
+        raise ValueError(
+            f"Missing columns: {missing}"
+        )
+
+    features = data.copy()
+
+    features["plant_protein_ratio"] = (
+        features["lentil_percentage"]
+        + features["algae_percentage"]
+    )
+
+    features["flavour_ingredient_ratio"] = (
+        features["berry_percentage"]
+        + features["honey_percentage"]
+    )
+
+    features["ph_distance_from_reference"] = (
+        features["ph"] - 4.5
+    ).abs()
+
+    return features
+
+
+if __name__ == "__main__":
+
+    example = pd.DataFrame({
+        "lentil_percentage": [60, 50, 55],
+        "algae_percentage": [20, 30, 25],
+        "berry_percentage": [15, 15, 15],
+        "honey_percentage": [5, 5, 5],
+        "ph": [4.5, 5.0, 4.8],
+        "electrical_conductivity": [1200, 1250, 1180]
+    })
+
+    print(create_features(example))
+File 8: src/taste_model.py
+This module provides a baseline machine-learning model for analysing consumer sensory feedback.
+
+"""
+Baseline sensory preference prediction.
+
+This is an example research model.
+A meaningful model requires a larger, representative
+dataset collected through structured sensory testing.
+"""
+
+import pandas as pd
+
+from sklearn.linear_model import Ridge
+from sklearn.model_selection import GroupKFold
+from sklearn.metrics import mean_absolute_error
+
+
+FEATURES = [
+    "lentil_percentage",
+    "algae_percentage",
+    "berry_percentage",
+    "honey_percentage"
+]
+
+
+def train_model(data: pd.DataFrame):
+
+    required = FEATURES + [
+        "overall_score",
+        "participant_id"
+    ]
+
+    missing = [
+        column for column in required
+        if column not in data.columns
+    ]
+
+    if missing:
+        raise ValueError(f"Missing columns: {missing}")
+
+    X = data[FEATURES]
+    y = data["overall_score"]
+    groups = data["participant_id"]
+
+    if groups.nunique() < 2:
+        raise ValueError(
+            "At least two participants are required "
+            "for grouped validation."
+        )
+
+    splits = min(3, groups.nunique())
+
+    model = Ridge(alpha=1.0)
+
+    cross_validator = GroupKFold(n_splits=splits)
+
+    scores = []
+
+    for train_index, test_index in cross_validator.split(
+        X, y, groups
+    ):
+
+        X_train = X.iloc[train_index]
+        X_test = X.iloc[test_index]
+
+        y_train = y.iloc[train_index]
+        y_test = y.iloc[test_index]
+
+        model.fit(X_train, y_train)
+
+        predictions = model.predict(X_test)
+
+        error = mean_absolute_error(
+            y_test, predictions
+        )
+
+        scores.append(error)
+
+    model.fit(X, y)
+
+    return model, scores
+
+
+if __name__ == "__main__":
+
+    data = pd.read_csv(
+        "data/example_sensory_feedback.csv"
+    )
+
+    model, errors = train_model(data)
+
+    print("Cross-validation MAE:", errors)
+    print("Average MAE:", sum(errors) / len(errors))
+File 9: src/aws_design.py
+This module demonstrates the structure of an experimental sensor event that could be sent to AWS for cloud-based processing.
+
+"""
+AWS integration design.
+
+Demonstrates how sensor data could be structured
+for transmission to AWS IoT Core or another endpoint.
+
+This example does not establish a live AWS connection.
+"""
+
+import json
+from datetime import datetime, timezone
+
+
+def create_sensor_event(
+    ph: float,
+    electrical_conductivity: float,
+    batch_id: str
+) -> dict:
+
+    event = {
+        "batch_id": batch_id,
+        "timestamp": datetime.now(
+            timezone.utc
+        ).isoformat(),
+
+        "sensor_data": {
+            "ph": ph,
+            "electrical_conductivity": (
+                electrical_conductivity
+            )
+        },
+
+        "project": (
+            "AI Lentil and Microalgae "
+            "Alternative Protein Platform"
+        )
+    }
+
+    return event
+
+
+def export_event(event: dict, filename: str):
+
+    with open(filename, "w") as file:
+
+        json.dump(
+            event,
+            file,
+            indent=4
+        )
+
+
+if __name__ == "__main__":
+
+    event = create_sensor_event(
+        ph=6.8,
+        electrical_conductivity=1200,
+        batch_id="LENTIL-001"
+    )
+
+    export_event(
+        event,
+        "sensor_event.json"
+    )
+
+    print(json.dumps(event, indent=4))
+4. Example datasets
+File 10: data/example_sensor_readings.csv
+
+timestamp,ph,electrical_conductivity
+2026-11-01T09:00:00,6.8,1200
+2026-11-01T09:05:00,6.7,1210
+2026-11-01T09:10:00,6.5,1230
+2026-11-01T09:15:00,6.2,1250
+2026-11-01T09:20:00,5.8,1270
+2026-11-01T09:25:00,5.5,1290
+2026-11-01T09:30:00,5.1,1300
+2026-11-01T09:35:00,4.8,1320
+These are illustrative sensor readings, not actual experimental results.
+File 11: data/example_sensory_feedback.csv
+
+participant_id,lentil_percentage,algae_percentage,berry_percentage,honey_percentage,overall_score
+P01,60,20,15,5,7
+P02,60,20,15,5,8
+P03,50,30,15,5,6
+P04,50,30,15,5,7
+P05,55,25,15,5,8
+P06,55,25,15,5,7
+This is demonstration data only. It is deliberately too small to establish reliable consumer preferences or validate a predictive model.
+5. Automated testing
+File 12: tests/test_formulation.py
+This file checks whether the protein calculation functions work correctly.
+
+import pytest
+
+from src.formulation import (
+    Ingredient,
+    calculate_protein,
+    analyse_formulation
+)
+
+
+def test_calculate_protein():
+
+    ingredient = Ingredient(
+        "Lentil protein",
+        100,
+        0.50
+    )
+
+    assert calculate_protein(ingredient) == 50
+
+
+def test_analyse_formulation():
+
+    ingredients = [
+        Ingredient("Lentil", 60, 0.50),
+        Ingredient("Algae", 40, 0.55)
+    ]
+
+    result = analyse_formulation(ingredients)
+
+    assert result["total_mass_g"] == 100
+
+    assert result["estimated_protein_g"] == 52
+
+    assert result["estimated_protein_percentage"] == 52
+
+
+def test_invalid_protein_fraction():
+
+    ingredient = Ingredient(
+        "Invalid",
+        100,
+        1.5
+    )
+
+    with pytest.raises(ValueError):
+        calculate_protein(ingredient)
+6. Technical documentation
+File 13: docs/architecture.md
+This explains how the different technologies connect.
+
+# System Architecture
+
+## Overview
+
+The project integrates food science, IoT, AI, Python and AWS.
+
+## 1. Ingredient Processing Layer
+
+Inputs:
+
+- Lentils
+- Spirulina or Chlorella
+- Berries
+- Honey
+
+Processing activities:
+
+- Ingredient preparation
+- Lentil protein recovery
+- Separate microalgae processing
+- Formulation experiments
+- Nutritional testing
+
+## 2. IoT Monitoring Layer
+
+Hardware:
+
+- Arduino
+- pH sensor
+- Electrical conductivity sensor
+- Breadboard
+- Resistors
+
+The sensors collect measurements from selected processing stages.
+
+## 3. Python Data Layer
+
+Python performs:
+
+- Sensor data ingestion
+- Data cleaning
+- Feature engineering
+- Formulation calculations
+- Machine learning preparation
+
+## 4. AWS Cloud Layer
+
+Proposed services:
+
+| AWS service | Intended function |
+|---|---|
+| AWS IoT Core | Sensor connectivity |
+| Amazon S3 | Data storage |
+| AWS Lambda | Event processing |
+| Amazon Bedrock | AI-assisted research |
+| Amazon SageMaker | Machine learning |
+| Amazon CloudWatch | Monitoring |
+| AWS IAM | Access management |
+
+## 5. AI Layer
+
+The AI system is intended to support:
+
+- Ingredient formulation analysis
+- Nutritional data analysis
+- Consumer preference prediction
+- Processing trend analysis
+- Experimental recommendations
+
+## 6. User Interface
+
+The platform will provide a dashboard for:
+
+- Viewing formulation experiments
+- Monitoring sensor measurements
+- Comparing experimental results
+- Analysing consumer feedback
+- Reviewing formulation recommendations
+
+## Architecture Flow
+
+Arduino sensors
+        |
+        v
+Python data collection
+        |
+        v
+AWS IoT Core / API
+        |
+        v
+AWS Lambda
+        |
+        v
+Amazon S3
+        |
+        v
+Amazon Bedrock / SageMaker
+        |
+        v
+AI formulation dashboard
+        |
+        v
+Researcher and farmer insights
+
+This represents the proposed architecture.
+Actual cloud deployment and integration must be completed and tested.
+File 14: docs/validation_plan.md
+This document describes how the project will be scientifically validated.
+
+# Scientific Validation Plan
+
+## 1. Objective
+
+To evaluate the nutritional, technical, sensory and economic feasibility of producing an alternative-protein ingredient from lentils and microalgae.
+
+## 2. Ingredient Validation
+
+Evaluate:
+
+- Lentil variety and quality
+- Microalgae species and supplier specifications
+- Ingredient protein content
+- Ingredient cost
+- Food-grade suitability
+
+## 3. Lentil Protein Recovery
+
+Investigate:
+
+- Milling conditions
+- Solid-to-liquid ratio
+- pH conditions
+- Processing temperature
+- Extraction time
+- Centrifugation conditions
+- Protein recovery
+
+Use controlled experiments to optimise the process.
+
+## 4. Microalgae Evaluation
+
+Evaluate:
+
+- Species
+- Protein content
+- Processing requirements
+- Cell disruption requirements
+- Taste and colour
+- Ingredient safety
+
+## 5. Nutritional Testing
+
+Use validated laboratory methods.
+
+Possible measurements:
+
+- Protein content
+- Moisture
+- Fat
+- Ash
+- Carbohydrates
+- Relevant micronutrients
+
+Protein content should be determined using validated methods such as Kjeldahl or Dumas.
+
+## 6. Sensory Evaluation
+
+Conduct structured human sensory testing.
+
+Evaluate:
+
+- Taste
+- Aroma
+- Texture
+- Colour
+- Overall acceptability
+
+Obtain appropriate consent and follow relevant research ethics requirements.
+
+## 7. Product Safety
+
+Evaluate:
+
+- Microbiological quality
+- Moisture content
+- Water activity
+- Storage stability
+- Packaging suitability
+
+## 8. AI Model Validation
+
+Evaluate:
+
+- Prediction accuracy
+- Mean absolute error
+- Cross-validation performance
+- Generalisation to unseen participants
+- Quality and quantity of experimental data
+
+## 9. Economic Assessment
+
+Calculate:
+
+- Raw ingredient cost
+- Processing cost
+- Energy consumption
+- Laboratory testing cost
+- Packaging cost
+- Distribution cost
+- Cost per kilogram of finished product
+- Cost per kilogram of verified protein
+
+## 10. Environmental Assessment
+
+Investigate:
+
+- Water consumption
+- Energy consumption
+- Processing waste
+- Ingredient sourcing
+- Transport requirements
+- Comparative environmental impacts
+
+## 11. Regulatory Requirements
+
+Investigate applicable Kenya Bureau of Standards (KEBS) requirements and other relevant food regulations before commercialisation.
+
+## 12. Expected Outcome
+
+A scientifically evaluated alternative-protein prototype supported by experimental data, AI-assisted formulation analysis and an initial commercial feasibility assessment.
+7. How to publish the repository on GitHub
+Step 1 — Create the repository
+GitHub
+Create a new repository
+•	Repository name: ai-lentil-algae-alternative-protein
+•	Description: AI-powered alternative protein innovation using lentils, microalgae, IoT and AWS.
+•	Choose Public if you want hackathon judges to access it.
+•	Select Python as the primary language.
+•	Create the repository.
+Step 2 — Add the files
+Open the repository, select Add file → Create new file, enter each file path from the structure above and paste its corresponding content.
+Step 3 — Commit your files
+Use a commit message such as:
+Initial commit: AI-powered lentil and microalgae alternative protein platform
+Step 4 — Test the code
+In your local terminal, run:
+pip install -r requirements.txt
+pytest
+Step 5 — Share the repository
+Your public repository URL will look like:
+https://github.com/YOUR-USERNAME/ai-lentil-algae-alternative-protein
+8. Suggested GitHub project description
+You can copy this into the repository's short description:
+AI-powered alternative protein innovation using locally sourced lentils and microalgae, with Python, machine learning, Arduino IoT sensors and AWS cloud technologies to support sustainable food production and agricultural value addition.
+Copy description
+One important point for your Hack the Fork submission: The repository is a working research scaffold, not evidence that the finished food product, AI model or AWS deployment has already been validated. Keep the example datasets labelled as illustrative, and add your actual laboratory results, sensor readings, model performance and photographs as you conduct the experiments. This will make the GitHub project much stronger and more credible to the judges.
+
+
