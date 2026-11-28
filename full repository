@@ -1,10 +1,5 @@
-Below is the GitHub repository in copy-and-paste format. You can create a new repository on GitHub, add the folders and files shown below, and paste each file's contents directly. No download is required.
 The repository is titled AI-Powered Lentil and Microalgae Alternative Protein Platform. It covers the food-science process, AI formulation analysis, Arduino sensor data, AWS integration, testing and validation.
 1. Repository structure
-Create a GitHub repository named:
-ai-lentil-algae-alternative-protein
-Create the following folder and file structure:
-ai-lentil-algae-alternative-protein/
 │
 ├── README.md
 ├── requirements.txt
@@ -30,11 +25,10 @@ ai-lentil-algae-alternative-protein/
     └── validation_plan.md
 2. Main repository files
 File 1: README.md
-This is the main document visitors will see when they open your GitHub repository.
 
-# AI-Powered Lentil and Microalgae Alternative Protein Platform
+# AI-powered lentil and microalgae alternative protein platform
 
-## Project Overview
+## Project overview
 
 This project explores the development of an affordable, nutritious and sustainable alternative-protein product using locally sourced lentils and microalgae, supported by Artificial Intelligence (AI), Internet of Things (IoT), Python and Amazon Web Services (AWS).
 
